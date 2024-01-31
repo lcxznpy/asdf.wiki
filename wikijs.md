@@ -1,3 +1,5 @@
+[wikijs官方文档](https://docs.requarks.io/)
+
 docker pull 镜像命令
 ```
 docker pull ghcr.io/requarks/wiki:2.5
