@@ -41,4 +41,7 @@ wikijs 的大纲有两种形式
 在添加中选择头部区域（类似于一级标题）或链接（类似于二级标题） 
 ![page2](https://github.com/lcxznpy/asdf/assets/80241815/3e04c082-8ff8-425d-b69e-d61b46f551c0)
 设置完成后在右上角点击应用保存设置
-
+移动大纲中元素位置
+![page3](https://github.com/lcxznpy/asdf/assets/80241815/52fddef9-1d3a-4ba8-8630-a84adc88f620)
+# 删除page
+在管理员界面的导航中选择元素删除后应用即可
