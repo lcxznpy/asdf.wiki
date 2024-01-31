@@ -1,5 +1,8 @@
 [wikijs官方文档](https://docs.requarks.io/)
 
+关于权限是如何分配的
+管理员先创建一个小组，为小组分配权限，设置用户注册默认被分配的小组，用户注册后，管理员需要先验证用户，用户才能登录，用户有着所在小组的操作权限。
+
 docker pull 镜像命令
 ```
 docker pull ghcr.io/requarks/wiki:2.5
@@ -15,7 +18,8 @@ docker run -d -p 8080:3000 --name wiki --restart unless-stopped -e "DB_TYPE=<数
 在左侧栏中选择locale，后修改语言，具体步骤如下
 ![langu](https://github.com/lcxznpy/asdf/assets/80241815/b5dbc577-9f52-43ea-9f75-72658799b593)
 
-# 创建小组，为小组分配权限，wikijs的每个成员都需要分配在小组上，wikijs中权限是分配到小组上的，成员被分配在小组上才有权限
+# 创建小组，为小组分配权限
+wikijs的每个成员都需要分配在小组上，wikijs中权限是分配到小组上的，成员被分配在小组上才有权限
 ![new_group](https://github.com/lcxznpy/asdf/assets/80241815/8df31967-1116-4f83-ac7d-94af399ff102)
 小组设置
 ![group_setting](https://github.com/lcxznpy/asdf/assets/80241815/bf4b871d-d1e1-48a4-9b8f-e2453990744e)
