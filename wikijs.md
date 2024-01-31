@@ -27,6 +27,18 @@ docker run -d -p 8080:3000 --name wiki --restart unless-stopped -e "DB_TYPE=<数
 设置3
 ![ssh3](https://github.com/lcxznpy/asdf/assets/80241815/b129e367-e215-4042-8e6d-8462c12dc801)
 
-
-
+# 内容展示
+wikijs 的大纲有两种形式
+形式1:展示wikijs中当前的所有文件和文件夹列表(默认全是md)
+![type1](https://github.com/lcxznpy/asdf/assets/80241815/5fe514f9-6197-4e43-8de1-0b8d93994328)
+形式2:自定义展示的大纲列表    
+![type](https://github.com/lcxznpy/asdf/assets/80241815/9956a423-acc9-4514-b7ac-a91a48cd8829)
+按照需求，就是在形式2中添加和删除page，大纲列表中的增加和删除page，并不是直接增加和删除文件，而是删除对文件的索引，文件还是在的
+# 新增page
+在github仓库下添加一个md，然后wikijs每几分钟（自定义）会从github仓库拉取最新的内容
+在管理员界面的导航中，可以增加和删除page
+![page1](https://github.com/lcxznpy/asdf/assets/80241815/69ab4a13-512c-41d5-b8eb-53739dea6118)
+在添加中选择头部区域（类似于一级标题）或链接（类似于二级标题） 
+![page2](https://github.com/lcxznpy/asdf/assets/80241815/3e04c082-8ff8-425d-b69e-d61b46f551c0)
+设置完成后在右上角点击应用保存设置
 
