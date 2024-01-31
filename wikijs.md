@@ -47,3 +47,6 @@ wikijs 的大纲有两种形式
 ![page3](https://github.com/lcxznpy/asdf/assets/80241815/52fddef9-1d3a-4ba8-8630-a84adc88f620)
 # 删除page
 在管理员界面的导航中选择元素删除后应用即可
+
+# 注意事项
+注册用户后不能第一时间登录，需要管理员验证过后才能登录
