@@ -33,8 +33,14 @@ wikijs的每个成员都需要分配在小组上，wikijs中权限是分配到�
 设置3
 ![ssh3](https://github.com/lcxznpy/asdf/assets/80241815/b129e367-e215-4042-8e6d-8462c12dc801)
 
-# 内容展示
-wikijs 的大纲有两种形式
+# 内容展示和引用
+可以在首页链接的文档引入其他文档
+进入首页查看内容
+![edit_front_page](https://github.com/lcxznpy/asdf/assets/80241815/b346f84b-c1b2-4a01-915e-a26238f9361a)
+编辑首页引入文档
+![quote](https://github.com/lcxznpy/asdf/assets/80241815/87aab2ff-4c33-4628-a45c-424bceed4842)
+
+# wikijs大纲  
 形式1:展示wikijs中当前的所有文件和文件夹列表(默认全是md)
 ![type1](https://github.com/lcxznpy/asdf/assets/80241815/5fe514f9-6197-4e43-8de1-0b8d93994328)
 形式2:自定义展示的大纲列表    
